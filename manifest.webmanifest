@@ -1,0 +1,11 @@
+{
+  "name": "Radio Erasmus",
+  "short_name": "Radio Erasmus",
+  "description": "Hét geluid van Rotterdam",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07559a",
+  "theme_color": "#07559a",
+  "icons": []
+}
